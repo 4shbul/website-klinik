@@ -1,0 +1,20 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="540" rx="36" fill="#DFF3EC"/>
+  <circle cx="572" cy="116" r="52" fill="#FF8A5B" fill-opacity="0.25"/>
+  <circle cx="144" cy="108" r="70" fill="#0B8F7A" fill-opacity="0.14"/>
+  <rect x="78" y="170" width="260" height="220" rx="26" fill="#FFFFFF"/>
+  <rect x="118" y="208" width="178" height="144" rx="18" fill="#F3FBF7"/>
+  <rect x="189" y="186" width="38" height="188" rx="10" fill="#0B8F7A"/>
+  <rect x="141" y="258" width="136" height="36" rx="10" fill="#0B8F7A"/>
+  <rect x="386" y="126" width="256" height="288" rx="34" fill="#FFFFFF"/>
+  <path d="M473 215C473 174.131 506.131 141 547 141C587.869 141 621 174.131 621 215V314H473V215Z" fill="#0B8F7A"/>
+  <circle cx="547" cy="187" r="44" fill="#FFD8C9"/>
+  <rect x="501" y="247" width="92" height="122" rx="26" fill="#F4F8F7"/>
+  <rect x="488" y="275" width="118" height="30" rx="15" fill="#FF8A5B"/>
+  <path d="M442 376C442 355.013 459.013 338 480 338H615C635.987 338 653 355.013 653 376V405H442V376Z" fill="#123A34"/>
+  <path d="M113 392H298C314.569 392 328 405.431 328 422V438H83V422C83 405.431 96.4315 392 113 392Z" fill="#123A34"/>
+  <rect x="430" y="432" width="236" height="18" rx="9" fill="#9ECBBE"/>
+  <rect x="86" y="456" width="232" height="18" rx="9" fill="#9ECBBE"/>
+  <text x="112" y="112" fill="#17342F" font-family="Arial, sans-serif" font-size="28" font-weight="700">Klinik</text>
+  <text x="112" y="144" fill="#5F7B74" font-family="Arial, sans-serif" font-size="18">Sehat Sentosa</text>
+</svg>
